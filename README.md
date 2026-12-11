@@ -24,4 +24,4 @@ bun run server
 
 - Subscription use is meant for personal use. Anything shared or shipped to other people should use an API key.
 - The direct method mimics the Claude Code client. Anthropic can change or block this at any time, and it can put the account at risk. The Agent SDK method is the sturdier of the two.
-- `src/direct/` is adapted from pi-sub-anthropic (MIT, see `src/direct/LICENSE`).
+- `src/direct/` is adapted from pi-sub-anthropic (MIT, see `LICENSE`).
